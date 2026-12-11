@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hover over the links</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: white;
+    }
+
+    nav {
+      background-color: white;
+      border-bottom: 1px solid white;
+      height: 70px;                
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+      height: 100%;
+    }
+
+
+    nav a {
+      color: black;                       
+      font-size: 18px;
+      text-decoration: underline;           
+      text-decoration-color: transparent;   
+      text-underline-offset: 6px;
+      text-decoration-thickness: 2px;
+
+    
+      transition: color 0.5s ease,
+                  font-size 0.5s ease,
+                  text-decoration-color 0.5s ease;
+    }
+
+    
+    nav a:hover {
+      color: blue;
+      font-size: 21px;                   
+      text-decoration-color: blue;     
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Courses</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+</body>
+</html>

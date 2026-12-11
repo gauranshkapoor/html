@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Product Card</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: white;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .card {
+      width: 280px;
+      background-color: white;
+      border-radius: 12px;
+      overflow: hidden;                          
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+    
+      transition: transform 0.4s ease,
+                  box-shadow 0.4s ease,
+                  background-color 0.4s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);                
+      box-shadow: 0 16px 30px rgba(0, 0, 0, 0.3);  
+      background-color: white;                   
+    }
+
+    .image-box {
+      overflow: hidden;                            
+    }
+
+    .image-box img {
+      display: block;
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+
+    
+      transition: transform 0.8s ease;
+    }
+
+    .image-box img:hover {
+      transform: scale(1.1);
+    }
+
+    
+    .info {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .info h3 {
+      font-size: 20px;
+      color: black;
+      margin-bottom: 8px;
+    }
+
+    .price {
+      font-size: 18px;
+      font-weight: bold;
+      color: green;
+      margin-bottom: 16px;
+    }
+
+    
+    .btn {
+      padding: 10px 24px;
+      font-size: 16px;
+      color: white;
+      background-color: blue;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+
+     
+      transition: background-color 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: orangered;                 
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="image-box">
+      <img
+        alt="Wireless headphones"
+        src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23e8eef7'/><path d='M85 120 V100 a65 65 0 0 1 130 0 V120' fill='none' stroke='%23333333' stroke-width='12' stroke-linecap='round'/><rect x='68' y='108' width='34' height='56' rx='12' fill='%232563eb'/><rect x='198' y='108' width='34' height='56' rx='12' fill='%232563eb'/></svg>">
+    </div>
+    <div class="info">
+      <h3>Wireless Headphones</h3>
+      <p class="price">₹1,999</p>
+      <button class="btn">Add to Cart</button>
+    </div>
+  </div>
+
+</body>
+</html>
